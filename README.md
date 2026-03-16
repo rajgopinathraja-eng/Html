@@ -1,2 +1,65 @@
-# Html
-Html
+<!DOCTYPE html>
+<html>
+<head>
+ <title style="color: white;">events</title>
+ <link rel="icon" href="img/date.png"> 
+
+</head>
+
+<body>
+    <center>
+    <h1 style="color: rgb(255, 255, 255);">Upcoming events 📅</h1>
+   <p style="color: white ;"> don't miss any of your important events. stay updated</p>
+    </center>
+
+  <hr>
+  <p style="color: rgb(255, 255, 255);">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus 
+interdum scelerisque eros a lacinia. Cras nisl eros, tempor eu nisl 
+nec, interdum ornare quam. Duis convallis, arcu in interdum consectetur,
+ipsum risus convallis tellus, et tincidunt sem ex quis libero. Fusce 
+volutpat pellentesque nisi, in semper nunc elementum in.
+ Suspendisse in varius tortor. Quisque in interdum massa, quis lacinia mauris.
+Cras scelerisque augue ac nibh malesuada, vel facilisis velit pharetra.
+ Nullam aliquet diam eget ipsum malesuada auctor at non lorem. 
+ Donec nulla erat, efficitur id egestas non, ultricies sodales dui. 
+ Phasellus facilisis ex vitae velit volutpat, a rhoncus arcu tincidunt.
+Fusce maximus pharetra nisi eu euismod. Donec id velit mattis, sodales
+metus lacinia, finibus diam.
+</p>
+<center>
+<img src="img/event1.png">
+<h1 style="color: white ;">photo gallery</h1>
+<h2> free entry | food free | pets are not allowed</h2>
+<p style="color: rgb(255, 255, 255);">The standard chunk of Lorem Ipsum used since the 1500s is reproduced
+ below for those interested. Sections 1.10.32 and 1.10.33 from "de 
+ Finibus Bonorum et Malorum" by Cicero are also reproduced in their 
+ exact original form, accompanied by English versions from the 1914 
+ translation by H. Rackham.
+</p>
+<img src="img/event2.png">
+</center>
+<center> 
+    <h1>
+    <a href="https://www.myntra.com/">fashion store</a>
+    </h1>
+    <h2>Free Entry | Free Food | Pets are Not Allowed</h2>
+     <p style="color: rgb(255, 255, 255);">The standard chunk of Lorem Ipsum used 
+        since the 1500s is reproduced below for those interested. Sections 1.10.32 and 
+        1.10.33 from "de Finibus Bonorum et Malorum" by Cicero are
+         also reproduced in their exact original form, accompanied 
+         by English versions from the 1914 translation by H. Rackham.
+        </p>
+
+</center>
+<hr>
+<center> 
+    <h1 style="color: white ;" > contect</h1>
+    <h2 style="color: white ;"> +91 787483783743 | eventcollab@gmail.com</h2>
+    <h3 style="color: white ;">9th street Avenue Park, Trichy, 625620</h3>
+    <body bgcolor="black"></body>
+   
+</center>
+</body> 
+  
+</html>
+
